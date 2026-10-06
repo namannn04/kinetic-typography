@@ -1,0 +1,11 @@
+{
+  "name": "kinetic-typography",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render:all": "bash scripts/render-all.sh",
+    "render:one": "bash scripts/render-all.sh",
+    "typecheck": "tsc --noEmit"
+  }
+}
